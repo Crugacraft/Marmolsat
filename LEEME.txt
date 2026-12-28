@@ -1,0 +1,13 @@
+MARMOL SAT - como obtener el VST3 para Windows
+
+1. Crea una cuenta gratis en github.com y un repositorio nuevo (boton "New").
+2. En el repositorio: "uploading an existing file". Arrastra TODO el contenido de esta carpeta
+   (incluida la carpeta .github) y pulsa "Commit changes".
+3. Abre la pestana "Actions". Espera a que "Compilar VST3" tenga palomita verde.
+   Si no aparece: "Add file > Create new file", nombre .github/workflows/build.yml,
+   y pega el contenido de ese archivo.
+4. Entra a la ejecucion y abajo, en "Artifacts", descarga MarmolSat-VST3-Windows.
+5. Copia la carpeta "Marmol Sat.vst3" a  C:\Program Files\Common Files\VST3
+6. En Ableton: Preferencias > Plug-Ins > activa VST3 > Volver a escanear.
+
+Si la compilacion sale en rojo, abre el paso con error y copia el texto.
